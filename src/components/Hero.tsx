@@ -62,9 +62,9 @@ export function Hero({
 
       <div className="relative overflow-hidden px-3 md:px-6" aria-hidden>
         <motion.p
-          className="select-none whitespace-nowrap text-center font-display text-[34vw] leading-[0.82] md:text-[24vw]"
+          className="select-none whitespace-nowrap text-center font-display text-[19vw] leading-[0.95] md:text-[15vw]"
           initial={reduce ? false : { y: "100%" }}
-          animate={{ y: "8%" }}
+          animate={{ y: "0%" }}
           transition={{ duration: 1.4, ease, delay: 0.1 }}
         >
           {BRAND}
