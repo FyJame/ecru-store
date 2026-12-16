@@ -1,37 +1,13 @@
-import Link from "next/link";
-import { BRAND, CONTACT_EMAIL, SOCIALS } from "@/lib/config";
-
+import { BRAND } from "@/lib/config";
 export function Footer() {
   return (
-    <footer className="bg-ink text-paper">
-      <div className="mx-auto grid max-w-[1600px] gap-12 px-5 py-16 md:grid-cols-[2fr_1fr_1fr_1fr] md:px-10">
-        <div>
-          <p className="font-display text-6xl leading-none md:text-8xl">{BRAND}</p>
-          <p className="mt-6 max-w-xs text-sm text-paper/60">Clothing cut simply and made to be worn for years.</p>
+    <footer className="border-t border-mist bg-paper">
+      <div className="mx-auto flex max-w-[1440px] flex-col justify-between gap-4 px-5 py-10 text-xs text-ash sm:flex-row sm:items-center md:px-10">
+        <div className="space-y-1">
+          <p className="font-display text-lg text-ink">Never Basic.</p>
+          <p>{BRAND} — The New Era</p>
         </div>
-        <div className="text-sm">
-          <p className="mb-4 text-paper/50">Shop</p>
-          <ul className="space-y-2">
-            <li><Link href="/shop" className="link-u">All products</Link></li>
-            <li><Link href="/collections" className="link-u">Collections</Link></li>
-            <li><Link href="/cart" className="link-u">Cart</Link></li>
-          </ul>
-        </div>
-        <div className="text-sm">
-          <p className="mb-4 text-paper/50">Follow</p>
-          <ul className="space-y-2">
-            {SOCIALS.map((s) => (
-              <li key={s.label}><a href={s.href} target="_blank" rel="noopener noreferrer" className="link-u">{s.label}</a></li>
-            ))}
-          </ul>
-        </div>
-        <div className="text-sm">
-          <p className="mb-4 text-paper/50">Contact</p>
-          <a href={`mailto:${CONTACT_EMAIL}`} className="link-u">{CONTACT_EMAIL}</a>
-        </div>
-      </div>
-      <div className="border-t border-paper/15 px-5 py-5 text-xs text-paper/50 md:px-10">
-        © {new Date().getFullYear()} {BRAND}. All rights reserved.
+        <p>Limited release. Tap any piece on the rail to place an order.</p>
       </div>
     </footer>
   );
