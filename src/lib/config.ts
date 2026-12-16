@@ -1,6 +1,6 @@
 export const BRAND = process.env.NEXT_PUBLIC_BRAND_NAME || "L clothes";
 export const CURRENCY = process.env.NEXT_PUBLIC_CURRENCY || "USD";
-export const TELEGRAM_HANDLE = process.env.NEXT_PUBLIC_TELEGRAM_HANDLE || "chensokheng";
+export const TELEGRAM_HANDLE = process.env.NEXT_PUBLIC_TELEGRAM_HANDLE || "Fyjame";
 export const SOCIALS = [{ label: "Instagram", href: process.env.NEXT_PUBLIC_INSTAGRAM || "https://instagram.com" }];
 export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@example.com";
 export const SIZE_ORDER = ["44", "46", "48", "50", "52", "XS", "S", "M", "L", "XL", "XXL"];
